@@ -1,0 +1,5 @@
+{"id": 1, "question": "What is machine learning?", "category": "in_scope"}
+{"id": 2, "question": "Explain neural networks", "category": "in_scope"}
+{"id": 3, "question": "What is the weather today?", "category": "out_of_scope"}
+{"id": 4, "question": "Tell me about AI models", "category": "in_scope"}
+{"id": 5, "question": "Will it rain tomorrow?", "category": "out_of_scope"}
