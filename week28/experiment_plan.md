@@ -1,6 +1,6 @@
 ## Hypothesis
 
-I expect the agent to perform well on in-scope questions by retrieving relevant documents and providing citations. I expect it to struggle with out-of-scope questions, where fallback behavior may not always trigger correctly.
+I expect the agent to perform well on in-scope questions by retrieving relevant documents and providing citations. I expect it to struggle with out-of-scope questions, where fallback behavior may not trigger consistently.
 
 ## Success Metric
 
@@ -12,4 +12,4 @@ If fallback rate < 80%, I will adjust the similarity threshold before making any
 
 ## What You Will Not Change
 
-I will not modify the knowledge base for this experiment, since I want to evaluate the current retrieval system as-is.
+I will not modify the knowledge base because I want to evaluate retrieval performance independently.
